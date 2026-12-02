@@ -248,8 +248,7 @@ def banner(t: dict, cfg: dict) -> str:
             f'<stop offset="1" stop-color="{t["card"]}" stop-opacity="0"/></linearGradient>'
             f'<clipPath id="c"><rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="10"/></clipPath></defs>',
             frame(w, h, t), f'<g clip-path="url(#c)">{grid}',
-            f'<rect x="431" y="0" width="240" height="{h}" fill="url(#fade)"/>',
-            f'<rect x="0" y="0" width="6" height="{h}" fill="{t["accent"]}"/></g>',
+            f'<rect x="431" y="0" width="240" height="{h}" fill="url(#fade)"/></g>',
             label(44, 74, cfg["role"], t, size=12, color=t["accent"], spacing=1.6),
             txt(44, 124, cfg["name"], 34, t["text"], weight=700)]
     for i, line in enumerate(tag):
