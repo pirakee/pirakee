@@ -32,3 +32,7 @@ The README column on a desktop profile is 831 px wide.
 - No emojis, no animations, no external image services. All images live in this repo.
 - Real text stays in Markdown where it matters (About me, activity lists). Every image has real `alt` text.
 - Language dots use GitHub's linguist colours.
+
+## Technology logos
+
+The tech stack card shows brand logos only (names are in the image `alt` text and in each tile's `<title>`). Logos live in `assets/icons/tech-src/` (Devicon, MIT; Simple Icons, CC0) and are embedded as base64 data URIs, because SVGs shown through `<img>` cannot load external files. Black logos (Express, GitHub) have `-dark.svg` recoloured copies. Tools with no published logo (.NET MAUI) get a monogram tile. To add one, drop `<slug>.svg` in that folder and add `{ "name": "...", "icon": "<slug>", "color": "#hex" }` to `stack.used` in `config/profile.json`.

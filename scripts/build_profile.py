@@ -295,6 +295,52 @@ def chips_card(t: dict, groups: list, title: str) -> str:
     return svg_doc(w, h, "\n".join(body), title)
 
 
+ICONS = ROOT / "assets" / "icons" / "tech-src"
+
+
+def icon_uri(slug: str, theme: str) -> str | None:
+    import base64
+    for p in ([ICONS / f"{slug}-dark.svg"] if theme == "dark" else []) + [ICONS / f"{slug}.svg"]:
+        if p.exists():
+            return "data:image/svg+xml;base64," + base64.b64encode(p.read_bytes()).decode()
+    return None
+
+
+def logo_card(t: dict, groups: list, title: str, theme: str) -> str:
+    """Full-width card: one row per group, brand logos in rounded tiles (no text names)."""
+    w, pad, tile, gap, lab_w = 831, 24, 60, 14, 190
+    h = 64 + len(groups) * (tile + 18) + 6
+    body = [frame(w, h, t), label(pad, 38, title, t, size=10.5)]
+    defs, y = [], 60
+    for gi, g in enumerate(groups):
+        if gi:
+            body.append(f'<line x1="{pad}" y1="{y - 9}" x2="{w - pad}" y2="{y - 9}" stroke="{t["border"]}" stroke-opacity="0.6"/>')
+        body.append(txt(pad, y + tile / 2 + 5, g["group"], 14, t["text"], weight=600))
+        x0 = pad + lab_w
+        for it in g["items"]:
+            name, slug, color = it["name"], it.get("icon", ""), it.get("color", t["accent"])
+            gid = f"glow-{gi}-{re.sub(r'[^a-z0-9]', '', name.lower())}"
+            defs.append(f'<radialGradient id="{gid}" cx="50%" cy="50%" r="60%">'
+                        f'<stop offset="0" stop-color="{color}" stop-opacity="{0.28 if theme == "dark" else 0.16}"/>'
+                        f'<stop offset="1" stop-color="{color}" stop-opacity="0"/></radialGradient>')
+            body.append(f'<g><title>{x(name)}</title>'
+                        f'<rect x="{x0}" y="{y}" width="{tile}" height="{tile}" rx="16" fill="{t["elev"]}"/>'
+                        f'<rect x="{x0}" y="{y}" width="{tile}" height="{tile}" rx="16" fill="url(#{gid})" '
+                        f'stroke="{t["border"]}"/>')
+            uri = icon_uri(slug, theme) if slug else None
+            if uri:
+                s = 34
+                body.append(f'<image x="{x0 + (tile - s) / 2:.0f}" y="{y + (tile - s) / 2:.0f}" width="{s}" height="{s}" href="{uri}"/>')
+            else:  # monogram tile for tools without a published logo
+                mono = it.get("monogram", name[:4]).upper()
+                body.append(f'<rect x="{x0 + 8}" y="{y + 8}" width="{tile - 16}" height="{tile - 16}" rx="11" fill="{color}"/>')
+                body.append(txt(x0 + tile / 2, y + tile / 2 + 4.5, mono, 12, "#FFFFFF", weight=700, family=MONO, anchor="middle"))
+            body.append("</g>")
+            x0 += tile + gap
+        y += tile + 18
+    return svg_doc(w, h, f'<defs>{"".join(defs)}</defs>\n' + "\n".join(body), title)
+
+
 def contact_button(t: dict, lab: str) -> str:
     w = int(text_width(lab, 14) + 40)
     body = (f'<rect x="0.5" y="0.5" width="{w - 1}" height="35" rx="8" fill="{t["card"]}" stroke="{t["border"]}"/>'
@@ -482,10 +528,12 @@ def build_static(cfg: dict) -> None:
     both(BANNERS / "profile-banner", banner, cfg)
     for i, item in enumerate(cfg.get("focus", [])):
         both(CARDS / f"focus-{i + 1}", focus_card, item, i)
-    both(CARDS / "stack-used", chips_card, cfg["stack"]["used"], "Used in real work")
-    if cfg["stack"].get("exploring"):
-        both(CARDS / "stack-exploring", chips_card, [{"group": "Exploring", "items": cfg["stack"]["exploring"]}],
-             "Currently exploring")
+    for name, t in THEMES.items():
+        write_atomic(CARDS / f"stack-used-{name}.svg", logo_card(t, cfg["stack"]["used"], "Used in real work", name))
+        if cfg["stack"].get("exploring"):
+            write_atomic(CARDS / f"stack-exploring-{name}.svg",
+                         logo_card(t, [{"group": "Exploring", "items": cfg["stack"]["exploring"]}],
+                                   "Currently exploring", name))
     for c in cfg.get("contacts", []):
         slug = re.sub(r"[^a-z0-9]+", "-", c["label"].lower()).strip("-")
         both(CARDS / f"contact-{slug}", contact_button, c["label"])

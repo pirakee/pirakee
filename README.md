@@ -27,7 +27,7 @@ I am a software developer from Jaffna, Sri Lanka. I build desktop applications w
 
 ## Tech stack
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-used-dark.svg"><img src="assets/cards/stack-used-light.svg" width="100%" alt="Used in real work. Languages: C#, JavaScript, Python, SQL. Frontend: React, Angular, React Native. Backend: .NET Core, Node.js, Express. Desktop: .NET MAUI, XAML. Data and tools: PostgreSQL, MongoDB, Git, GitHub."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/stack-used-dark.svg"><img src="assets/cards/stack-used-light.svg" width="100%" alt="Tech stack used in real work. Languages: C#, JavaScript, Python. Frontend and mobile: React, React Native, Angular. Backend: .NET, Node.js, Express. Desktop: .NET MAUI. Data and tools: PostgreSQL, MongoDB, Git, GitHub."></picture>
 
 <!-- PROFILE:FEATURED:START -->
 ## Featured projects

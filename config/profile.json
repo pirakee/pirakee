@@ -35,42 +35,92 @@
       {
         "group": "Languages",
         "items": [
-          "C#",
-          "JavaScript",
-          "Python",
-          "SQL"
+          {
+            "name": "C#",
+            "icon": "csharp",
+            "color": "#9B4F96"
+          },
+          {
+            "name": "JavaScript",
+            "icon": "javascript",
+            "color": "#F7DF1E"
+          },
+          {
+            "name": "Python",
+            "icon": "python",
+            "color": "#3776AB"
+          }
         ]
       },
       {
-        "group": "Frontend",
+        "group": "Frontend and mobile",
         "items": [
-          "React",
-          "Angular",
-          "React Native"
+          {
+            "name": "React and React Native",
+            "icon": "react",
+            "color": "#61DAFB"
+          },
+          {
+            "name": "Angular",
+            "icon": "angular",
+            "color": "#DD0031"
+          }
         ]
       },
       {
         "group": "Backend",
         "items": [
-          ".NET Core",
-          "Node.js",
-          "Express"
+          {
+            "name": ".NET",
+            "icon": "dotnet",
+            "color": "#512BD4"
+          },
+          {
+            "name": "Node.js",
+            "icon": "nodejs",
+            "color": "#5FA04E"
+          },
+          {
+            "name": "Express",
+            "icon": "express",
+            "color": "#8B949E"
+          }
         ]
       },
       {
         "group": "Desktop",
         "items": [
-          ".NET MAUI",
-          "XAML"
+          {
+            "name": ".NET MAUI",
+            "icon": "",
+            "monogram": "MAUI",
+            "color": "#512BD4"
+          }
         ]
       },
       {
         "group": "Data and tools",
         "items": [
-          "PostgreSQL",
-          "MongoDB",
-          "Git",
-          "GitHub"
+          {
+            "name": "PostgreSQL",
+            "icon": "postgresql",
+            "color": "#336791"
+          },
+          {
+            "name": "MongoDB",
+            "icon": "mongodb",
+            "color": "#47A248"
+          },
+          {
+            "name": "Git",
+            "icon": "git",
+            "color": "#F05032"
+          },
+          {
+            "name": "GitHub",
+            "icon": "github",
+            "color": "#8B949E"
+          }
         ]
       }
     ],
