@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="831" height="120" viewBox="0 0 831 120" role="img" aria-label="Languages used in public repositories">
+<title>Languages used in public repositories</title>
+<rect x="0.5" y="0.5" width="830" height="119" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="24" y="36" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636E" text-anchor="start">LANGUAGES IN MY PUBLIC REPOS (BY BYTES)</text>
+<clipPath id="bar"><rect x="24" y="52" width="783" height="10" rx="5"/></clipPath><g clip-path="url(#bar)">
+<rect x="24.00" y="52" width="426.96" height="10" fill="#178600"/>
+<rect x="450.96" y="52" width="356.04" height="10" fill="#3572A5"/>
+</g>
+<circle cx="29" cy="87" r="5" fill="#178600"/>
+<text x="42" y="92" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">C#</text>
+<text x="261" y="92" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="400" fill="#59636E" text-anchor="end">54.5%</text>
+<circle cx="290" cy="87" r="5" fill="#3572A5"/>
+<text x="303" y="92" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">Python</text>
+<text x="522" y="92" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="13" font-weight="400" fill="#59636E" text-anchor="end">45.5%</text>
+</svg>

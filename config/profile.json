@@ -1,0 +1,101 @@
+{
+  "username": "pirakee",
+  "owners": [
+    "pirakee"
+  ],
+  "name": "Pirakeerthan Mathiyalakan",
+  "short_name": "Pirakee",
+  "role": "Full Stack Developer Intern",
+  "company": "Unicom TIC Incubator",
+  "since": "Jan 2026",
+  "location": "Jaffna, Sri Lanka",
+  "tagline": "Building desktop and full-stack web applications with .NET and JavaScript.",
+  "focus_now": "Full-stack web and .NET desktop apps",
+  "contacts": [],
+  "focus": [
+    {
+      "title": "Full-stack web",
+      "body": "React, Node.js and PostgreSQL applications, from the database schema to the UI."
+    },
+    {
+      "title": "Desktop apps",
+      "body": "Windows desktop applications built with .NET MAUI and XAML."
+    },
+    {
+      "title": "Backend APIs",
+      "body": "REST APIs and services with .NET Core and Node.js."
+    },
+    {
+      "title": "Mobile and frontend",
+      "body": "Mobile apps with React Native and web frontends with Angular."
+    }
+  ],
+  "stack": {
+    "used": [
+      {
+        "group": "Languages",
+        "items": [
+          "C#",
+          "JavaScript",
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "group": "Frontend",
+        "items": [
+          "React",
+          "Angular",
+          "React Native"
+        ]
+      },
+      {
+        "group": "Backend",
+        "items": [
+          ".NET Core",
+          "Node.js",
+          "Express"
+        ]
+      },
+      {
+        "group": "Desktop",
+        "items": [
+          ".NET MAUI",
+          "XAML"
+        ]
+      },
+      {
+        "group": "Data and tools",
+        "items": [
+          "PostgreSQL",
+          "MongoDB",
+          "Git",
+          "GitHub"
+        ]
+      }
+    ],
+    "exploring": []
+  },
+  "featured": [
+    {
+      "repo": "AI_assistant_simple_model",
+      "status": ""
+    },
+    {
+      "repo": "Unicom-Tic-Management-System",
+      "status": ""
+    },
+    {
+      "repo": "SchoolManageSystem",
+      "status": ""
+    },
+    {
+      "repo": "banking_app",
+      "status": ""
+    }
+  ],
+  "building": [],
+  "learning": [],
+  "articles_rss": "",
+  "articles": []
+}

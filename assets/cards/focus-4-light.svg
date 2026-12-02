@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="132" viewBox="0 0 410 132" role="img" aria-label="Mobile and frontend">
+<title>Mobile and frontend</title>
+<rect x="0.5" y="0.5" width="409" height="131" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="24" y="34" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="1.2" fill="#0969DA" text-anchor="start">04</text>
+<text x="24" y="62" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">Mobile and frontend</text>
+<text x="24" y="88" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636E" text-anchor="start">Mobile apps with React Native and web frontends with</text>
+<text x="24" y="108" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636E" text-anchor="start">Angular.</text>
+</svg>

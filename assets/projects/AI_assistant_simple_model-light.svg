@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="150" viewBox="0 0 410 150" role="img" aria-label="AI_assistant_simple_model repository">
+<title>AI_assistant_simple_model repository</title>
+<rect x="0.5" y="0.5" width="409" height="149" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="24" y="34" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636E" text-anchor="start">REPOSITORY</text>
+<text x="24" y="62" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="17" font-weight="600" fill="#1F2328" text-anchor="start">AI_assistant_simple_model</text>
+<text x="24" y="88" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636E" text-anchor="start">This code creates a safe AI voice assistant with</text>
+<text x="24" y="108" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#59636E" text-anchor="start">LiveKit and Gemini, ensuring ethical, filtered replies.</text>
+<circle cx="29" cy="125" r="5" fill="#3572A5"/>
+<text x="40" y="130" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2328" text-anchor="start">Python</text>
+<text x="98" y="130" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#59636E" text-anchor="start">2 stars</text>
+<text x="386" y="130" font-family="'JetBrains Mono', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="12" font-weight="400" fill="#59636E" text-anchor="end">last push 2025-09-10</text>
+</svg>

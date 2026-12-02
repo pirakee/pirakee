@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="831" height="104" viewBox="0 0 831 104" role="img" aria-label="Profile status">
+<title>Profile status</title>
+<rect x="0.5" y="0.5" width="830" height="103" rx="10" fill="#F6F8FA" stroke="#D0D7DE"/>
+<text x="24" y="40" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636E" text-anchor="start">FOCUS</text>
+<text x="24" y="66" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">Full-stack web and .NET</text>
+<text x="24" y="85" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">desktop apps</text>
+<line x1="208" y1="24" x2="208" y2="80" stroke="#D0D7DE"/>
+<text x="220" y="40" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636E" text-anchor="start">CURRENT PROJECT</text>
+<text x="220" y="66" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">Not set</text>
+<line x1="404" y1="24" x2="404" y2="80" stroke="#D0D7DE"/>
+<text x="416" y="40" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636E" text-anchor="start">LAST PUBLIC PUSH</text>
+<text x="416" y="66" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">2025-09-10</text>
+<line x1="599" y1="24" x2="599" y2="80" stroke="#D0D7DE"/>
+<text x="611" y="40" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#59636E" text-anchor="start">LATEST RELEASE</text>
+<text x="611" y="66" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2328" text-anchor="start">None yet</text>
+</svg>
